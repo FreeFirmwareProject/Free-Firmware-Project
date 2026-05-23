@@ -42,7 +42,7 @@ This GitHub account and the email listed here are the **only** official identity
 - Allow community verification  
 - Remove files reported as harmful or non‑consensual  
 - Maintain a transparent request/response system  
-- Provide a safe, open alternative to paywalled firmware sites  
+- Provide a ***FREE***, safe, open alternative to paywalled firmware sites  
 
 ---
 
@@ -65,7 +65,7 @@ GitHub is used **only** for identity, documentation, and verification.
 
 ## 🛡️ Ethics & Consent
 
-FFP follows strict rules:
+FFP is and will always remain **free to access and free to contribute to**.
 
 - Only accept firmware that was **freely given**  
 - Remove any file reported as non‑consensual  
